@@ -1,5 +1,8 @@
 {
   "name": "vervium-cloud-ai",
+  "scripts": {
+    "start": "node app.js"
+  },
   "description": "Vervium Cloud AI. Now with 400% more cloud.",
   "type": "module",
   "dependencies": {
